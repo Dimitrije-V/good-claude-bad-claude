@@ -6,7 +6,11 @@ Pat the laptop gently three times to encourage Claude. Smack it to interrupt and
 
 Uses the built-in accelerometer in Apple Silicon MacBooks to detect gestures, then types the corresponding message into your active Claude Code session. A small animated Claude overlay appears on screen to acknowledge each interaction.
 
-https://github.com/user-attachments/assets/placeholder-for-demo-video
+
+
+https://github.com/user-attachments/assets/0c99a69f-795f-41af-a1f1-f251c7bf27cd
+
+
 
 ## Compatible hardware
 

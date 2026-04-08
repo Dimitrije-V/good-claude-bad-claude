@@ -65,6 +65,11 @@ Press `Ctrl+C` to stop.
 2. `pet` reads sensor events, classifies them as taps or smacks based on amplitude thresholds, and manages a transparent WebKit overlay for visual feedback
 3. Detected gestures are typed into the active terminal window via macOS Accessibility (System Events)
 
+## Credits
+I was inspired by:
+https://github.com/taigrr/spank/
+https://github.com/GitFrog1111/badclaude
+
 ## License
 
 MIT
